@@ -1,0 +1,6 @@
+{
+  "name": "Oliy Matematika — Taqdimot",
+  "description": "Gidroenergetika yo'nalishi 38-26 guruh talabasi Ne'matov Islomjon tomonidan Oliy matematika fanidan yaratilgan rang-barang va naqshinkor interaktiv taqdimot. Qabul qildi: Usmonova Nodiraxon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
